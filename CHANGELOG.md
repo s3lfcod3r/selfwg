@@ -5,9 +5,13 @@ Neueste Version zuerst. Die ausführlichen Release-Notes stehen unter [GitHub Re
 
 ---
 
-## 1.2.6 · Build 9 · December 2026 🔒
+## 1.2.7 · Build 10 · December 2026 🔒
 - 🇬🇧 Security update: **no screenshots / screen recording** of the app and no preview in the recent-apps view; the **app lock is on by default** (if the phone has a device lock); showing the private or preshared key now asks for **fingerprint / device lock**; tunnel data is excluded from backup and phone-to-phone transfer; WireGuard library updated to 1.0.20260102. Not tested on a device.
 - 🇩🇪 Sicherheitsupdate: **Keine Screenshots / Bildschirmaufnahmen** der App mehr und keine Vorschau in der App-Übersicht; die **App-Sperre ist standardmäßig an** (wenn das Handy eine Gerätesperre hat); das Anzeigen des privaten oder Vorab-Schlüssels fragt jetzt nach **Fingerabdruck / Gerätesperre**; Tunnel-Daten sind von Backup und Handy-Umzug ausgeschlossen; WireGuard-Bibliothek auf 1.0.20260102 aktualisiert. Nicht auf einem Gerät getestet.
+
+## 1.2.6 · Build 9 · November 2026
+- 🇬🇧 Ko-fi coffee icon next to the settings gear and a support button in the settings dialog; opens the Ko-fi page in the browser, no tracking. Not tested on a device.
+- 🇩🇪 Ko-fi-Kaffeesymbol neben dem Zahnrad und Unterstützen-Knopf im Einstellungsdialog; öffnet die Ko-fi-Seite im Browser, kein Tracking. Nicht auf einem Gerät getestet.
 
 ## 1.2.5 · Build 8 · September 2026
 - 🇬🇧 Fix: the Doze alarm restarts the **60 s watchdog loop** when the tunnel should be up (before, after a process restart it only ran every 15 minutes); `keystore.properties.example` corrected. Not tested on a device.
