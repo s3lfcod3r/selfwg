@@ -87,14 +87,14 @@ fun EditTunnelScreen(
                 Field(s.fieldName, "", name, singleLine = true) { name = it }
 
                 SectionLabel("[Interface]")
-                Field(s.lPrivateKey, s.dPrivateKey, f.privateKey, singleLine = true, secret = true) { f = f.copy(privateKey = it) }
+                Field(s.lPrivateKey, s.dPrivateKey, f.privateKey, singleLine = true, secret = true, revealTitle = s.revealTitle, revealSub = s.revealSub) { f = f.copy(privateKey = it) }
                 Field(s.lAddress, s.dAddress, f.address, singleLine = true) { f = f.copy(address = it) }
                 Field(s.lDns, s.dDns, f.dns, singleLine = true) { f = f.copy(dns = it) }
                 Field(s.lMtu, s.dMtu, f.mtu, singleLine = true) { f = f.copy(mtu = it) }
 
                 SectionLabel("[Peer]")
                 Field(s.lPublicKey, s.dPublicKey, f.publicKey, singleLine = true) { f = f.copy(publicKey = it) }
-                Field(s.lPresharedKey, s.dPresharedKey, f.presharedKey, singleLine = true, secret = true) { f = f.copy(presharedKey = it) }
+                Field(s.lPresharedKey, s.dPresharedKey, f.presharedKey, singleLine = true, secret = true, revealTitle = s.revealTitle, revealSub = s.revealSub) { f = f.copy(presharedKey = it) }
                 Field(s.lEndpoint, s.dEndpoint, f.endpoint, singleLine = true) { f = f.copy(endpoint = it) }
                 Field(s.lAllowedIps, s.dAllowedIps, f.allowedIps, singleLine = true) { f = f.copy(allowedIps = it) }
                 Field(s.lKeepalive, s.dKeepalive, f.keepalive, singleLine = true) { f = f.copy(keepalive = it) }
@@ -144,8 +144,11 @@ private fun Field(
     value: String,
     singleLine: Boolean,
     secret: Boolean = false,
+    revealTitle: String = "",
+    revealSub: String = "",
     onChange: (String) -> Unit
 ) {
+    val context = LocalContext.current
     var revealed by remember { mutableStateOf(false) }
     OutlinedTextField(
         value = value,
@@ -164,7 +167,11 @@ private fun Field(
         },
         trailingIcon = if (!secret) null else {
             {
-                IconButton(onClick = { revealed = !revealed }) {
+                IconButton(onClick = {
+                    // Aufdecken nur nach Fingerabdruck/Gerätesperre, Verdecken immer.
+                    if (revealed) revealed = false
+                    else AppLock.confirm(context, revealTitle, revealSub) { revealed = true }
+                }) {
                     Icon(
                         imageVector = if (revealed) Icons.Filled.VisibilityOff else Icons.Filled.Visibility,
                         contentDescription = null

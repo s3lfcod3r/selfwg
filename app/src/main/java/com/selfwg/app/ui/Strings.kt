@@ -62,6 +62,10 @@ data class Strings(
     // Einstellungen
     val biometricTitle: String,
     val biometricSub: String,
+    val unlockTitle: String,
+    val unlockSub: String,
+    val revealTitle: String,
+    val revealSub: String,
     val autoBootTitle: String,
     val autoBootSub: String,
     val watchdogInfo: String,
@@ -115,6 +119,8 @@ object I18n {
         chooseApps = "Apps wählen", appsSelected = "ausgewählt", searchApps = "Suchen",
         biometricTitle = "Mit Fingerabdruck schützen",
         biometricSub = "App-Start per Fingerabdruck/Gerätesperre sichern.",
+        unlockTitle = "SelfWG entsperren", unlockSub = "Mit Fingerabdruck oder Gerätesperre bestätigen",
+        revealTitle = "Schlüssel anzeigen", revealSub = "Zum Anzeigen mit Fingerabdruck oder Gerätesperre bestätigen",
         autoBootTitle = "Nach Neustart verbinden",
         autoBootSub = "Automatisch verbinden, wenn das Handy neu startet.",
         watchdogInfo = "Der Wächter prüft alle 60 Sek und zusätzlich alle 15 Min, ob die Server-IP " +
@@ -160,6 +166,8 @@ object I18n {
         chooseApps = "Choose apps", appsSelected = "selected", searchApps = "Search",
         biometricTitle = "Protect with fingerprint",
         biometricSub = "Secure app start with fingerprint/device lock.",
+        unlockTitle = "Unlock SelfWG", unlockSub = "Confirm with fingerprint or device lock",
+        revealTitle = "Show key", revealSub = "Confirm with fingerprint or device lock to show it",
         autoBootTitle = "Connect after reboot",
         autoBootSub = "Connect automatically when the phone restarts.",
         watchdogInfo = "The watchdog checks every 60 s and additionally every 15 min whether the server IP " +

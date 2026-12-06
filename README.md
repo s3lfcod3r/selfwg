@@ -6,7 +6,7 @@
 *Eigenständiger WireGuard®-Client für Android mit Auto-Reconnect-Wächter — übersteht die tägliche Zwangstrennung, dein Tunnel bleibt einfach oben.*
 
 [![Download](https://img.shields.io/badge/download-latest%20APK-33A78C?logo=android&logoColor=white)](https://github.com/s3lfcod3r/selfwg/releases/latest)
-![Version](https://img.shields.io/badge/version-1.2.5-33A78C)
+![Version](https://img.shields.io/badge/version-1.2.6-33A78C)
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved-8A9CAA)](LICENSE)
 ![Stack](https://img.shields.io/badge/stack-Kotlin%20%C2%B7%20Compose-43D3AD)
 ![App](https://img.shields.io/badge/app-Android%208%2B-9DBDD0)
