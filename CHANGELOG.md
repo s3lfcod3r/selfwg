@@ -5,6 +5,10 @@ Neueste Version zuerst. Die ausführlichen Release-Notes stehen unter [GitHub Re
 
 ---
 
+## 1.2.8 · Build 11 · December 2026 🐛
+- 🇬🇧 Bugfix: the tunnel editor no longer loses data when saving — multi-peer configs, unknown sections (e.g. Table) and comments are now preserved exactly, and the key spelling in the config stays as typed. The editor shows the first peer (previously the last one won). Debug build verified; not tested on a device.
+- 🇩🇪 Bugfix: Der Tunnel-Editor verliert beim Speichern keine Daten mehr — Multi-Peer-Configs, unbekannte Sektionen (z. B. Table) und Kommentare bleiben exakt erhalten, und die Schreibweise der Schlüssel in der Config bleibt wie getippt. Der Editor zeigt den ersten Peer (zuvor gewann der letzte). Debug-Build geprüft; nicht auf einem Gerät getestet.
+
 ## 1.2.7 · Build 10 · December 2026 🔒
 - 🇬🇧 Security update: **no screenshots / screen recording** of the app and no preview in the recent-apps view; the **app lock is on by default** (if the phone has a device lock); showing the private or preshared key now asks for **fingerprint / device lock**; tunnel data is excluded from backup and phone-to-phone transfer; WireGuard library updated to 1.0.20260102. Not tested on a device.
 - 🇩🇪 Sicherheitsupdate: **Keine Screenshots / Bildschirmaufnahmen** der App mehr und keine Vorschau in der App-Übersicht; die **App-Sperre ist standardmäßig an** (wenn das Handy eine Gerätesperre hat); das Anzeigen des privaten oder Vorab-Schlüssels fragt jetzt nach **Fingerabdruck / Gerätesperre**; Tunnel-Daten sind von Backup und Handy-Umzug ausgeschlossen; WireGuard-Bibliothek auf 1.0.20260102 aktualisiert. Nicht auf einem Gerät getestet.
