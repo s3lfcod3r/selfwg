@@ -26,8 +26,8 @@ android {
         // targetSdk 34: vermeidet das erzwungene Edge-to-Edge von Android 15,
         // damit die System-Navigationsleiste nicht ueber der App liegt.
         targetSdk = 34
-        versionCode = 10
-        versionName = "1.2.7"
+        versionCode = 11
+        versionName = "1.2.8"
     }
     signingConfigs {
         // Debug-Keystore (Passwort "android" ist Android-Standard, kein Secret).
