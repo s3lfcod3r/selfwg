@@ -5,6 +5,10 @@ Neueste Version zuerst. Die ausführlichen Release-Notes stehen unter [GitHub Re
 
 ---
 
+## 1.2.9 · Build 12 · December 2026 🐛
+- 🇬🇧 Bugfix: tunnels are no longer overwritten when the storage is damaged; the unreadable-storage message stays visible, and the watchdog keeps running after a tunnel switch. Debug build verified; not tested on a device.
+- 🇩🇪 Bugfix: Tunnel werden bei beschädigtem Speicher nicht mehr überschrieben; die Meldung bei unlesbarem Speicher bleibt sichtbar, und die Überwachung läuft nach Tunnelwechsel weiter. Debug-Build geprüft; nicht auf einem Gerät getestet.
+
 ## 1.2.8 · Build 11 · December 2026 🐛
 - 🇬🇧 Bugfix: the tunnel editor no longer loses data when saving — multi-peer configs, unknown sections (e.g. Table) and comments are now preserved exactly, and the key spelling in the config stays as typed. The editor shows the first peer (previously the last one won). Debug build verified; not tested on a device.
 - 🇩🇪 Bugfix: Der Tunnel-Editor verliert beim Speichern keine Daten mehr — Multi-Peer-Configs, unbekannte Sektionen (z. B. Table) und Kommentare bleiben exakt erhalten, und die Schreibweise der Schlüssel in der Config bleibt wie getippt. Der Editor zeigt den ersten Peer (zuvor gewann der letzte). Debug-Build geprüft; nicht auf einem Gerät getestet.
