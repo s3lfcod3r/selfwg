@@ -5,7 +5,8 @@ Zum Finden: `rg -n "BEGRIFF"`. Grosse Dateien nur zeilenweise (`sed -n`).
 
 ## WICHTIG: Quellcode ist `app/` — NICHT `_android-src/`
 
-- **`app/` = der einzige echte, gebaute Quellcode** (GitHub-Stand: versionCode 10 / v1.2.7).
+- **`app/` = der einzige echte, gebaute Quellcode. Liegt NUR LOKAL** (gitignored, samt Gradle-Dateien im Hauptordner).
+  Auf GitHub kommen nur Doku und fertige APKs (Releases). Quellcode **nie** pushen, auch nicht mit `git add -f`.
   Hier wird gebaut, hier liegen die echten Kotlin-Quellen, Manifest und Resources.
 - **`_android-src/` = VERALTETER, gitignorerter Duplikat-Ordner** (eigener alter Stand: versionCode 6 / v1.2.3,
   mit eigenem `.git` und Build-Muell). Er ist **nie** der Build-Ort und wird **nie** gebaut.
@@ -15,7 +16,7 @@ Zum Finden: `rg -n "BEGRIFF"`. Grosse Dateien nur zeilenweise (`sed -n`).
 **Versionsskala (nicht vermischen!):**
 | Ort | versionCode | versionName |
 |---|---|---|
-| `app/` (GitHub, gebaut) | 10 | 1.2.7 |
+| `app/` (nur lokal, gebaut) | 12 | 1.2.9 |
 | `_android-src/` (veraltet) | 6 | 1.2.3 |
 
 ## Typ & Stack
@@ -32,7 +33,7 @@ bash /mnt/user/appdata/android-build/apk-release.sh selfwg         # komplettes 
 ## Struktur (oberste Ebenen)
 
 - `.github/` — CI/Workflows (SelfStore-Sync)
-- `app/` — **App-Code (der echte, gebaute Stand)**
+- `app/` — **App-Code (der echte, gebaute Stand, nur lokal)**
 - `assets/`
 - `_android-src/` — veralteter Duplikat-Ordner (gitignored, nicht bauen)
 

@@ -18,3 +18,8 @@ keystore.properties
 
 # Android-Quellcode: nur lokal, NICHT pushen
 /_android-src/
+/app/
+/build.gradle.kts
+/settings.gradle.kts
+/gradle.properties
+/keystore.properties.example

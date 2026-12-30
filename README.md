@@ -108,13 +108,7 @@ Security update history → [CHANGELOG.md](CHANGELOG.md) (entries marked 🔒).
 
 ### 🛠️ Development
 
-System Gradle + JDK 17/21 (no Android Studio required). For a release build, copy `keystore.properties.example` to `keystore.properties` and fill in your signing key first.
-
-```bash
-gradle assembleRelease
-```
-
-APK: `app/build/outputs/apk/release/app-release.apk`. A new GitHub release triggers the SelfStore catalog sync ([`notify-selfstore.yml`](.github/workflows/notify-selfstore.yml)).
+This repository contains the documentation and the finished, signed APKs ([Releases](https://github.com/s3lfcod3r/selfwg/releases)). The app source code is not published. A new GitHub release triggers the SelfStore catalog sync ([`notify-selfstore.yml`](.github/workflows/notify-selfstore.yml)).
 
 <a id="en-roadmap"></a>
 
@@ -219,13 +213,7 @@ Verlauf der Sicherheitsupdates → [CHANGELOG.md](CHANGELOG.md) (Einträge mit �
 
 ### 🛠️ Entwicklung
 
-System-Gradle + JDK 17/21 (kein Android Studio nötig). Für einen Release-Build zuerst `keystore.properties.example` nach `keystore.properties` kopieren und deinen Signaturschlüssel eintragen.
-
-```bash
-gradle assembleRelease
-```
-
-APK: `app/build/outputs/apk/release/app-release.apk`. Ein neues GitHub-Release stößt den SelfStore-Katalog-Sync an ([`notify-selfstore.yml`](.github/workflows/notify-selfstore.yml)).
+Dieses Repository enthält die Dokumentation und die fertigen, signierten APKs ([Releases](https://github.com/s3lfcod3r/selfwg/releases)). Der Quellcode der App wird nicht veröffentlicht. Ein neues GitHub-Release stößt den SelfStore-Katalog-Sync an ([`notify-selfstore.yml`](.github/workflows/notify-selfstore.yml)).
 
 <a id="de-roadmap"></a>
 
