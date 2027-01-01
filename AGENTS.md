@@ -16,12 +16,26 @@ Zum Finden: `rg -n "BEGRIFF"`. Grosse Dateien nur zeilenweise (`sed -n`).
 **Versionsskala (nicht vermischen!):**
 | Ort | versionCode | versionName |
 |---|---|---|
-| `app/` (nur lokal, gebaut) | 12 | 1.2.9 |
+| `app/` (nur lokal, gebaut) | 13 | 1.2.10 |
 | `_android-src/` (veraltet) | 6 | 1.2.3 |
 
 ## Typ & Stack
 
 - Android-App (Kotlin + Jetpack Compose), WireGuard-Tunnel-Bibliothek.
+
+## Wächter bei wechselnder Internetadresse
+
+- Die öffentliche Internetadresse kann sich etwa alle 24 Stunden ändern. Der Wächter prüft die Server-IP alle 60 s und baut bei einer Änderung kontrolliert neu auf, auch wenn gerade keine Daten fließen.
+- Ein natives UP ohne Handshake bleibt eingeschaltet; passive Wächter-Ticks lesen nur und trennen den Tunnel nicht.
+- Im virtuellen Android mit `vpn:umzug` die Server-Adresse wechseln, zwei Minuten warten: Der Tunnel muss ohne Bedienung an sein und Daten durchlassen.
+
+## Alltag ohne private Daten
+
+- SelfWG ist für einen dauerhaft eingeschalteten VPN-Tunnel im Alltag gedacht, auch wenn lange keine Daten fließen.
+- Der Tunnel soll nur durch Sven selbst ausgeschaltet werden, nicht weil gerade keine Antwort oder kein frischer Handshake vorliegt.
+- Bei fehlender Serverantwort soll die App ehrlich „Warte auf Server“ anzeigen und automatisch weiter versuchen, ohne den Tunnel auszuschalten.
+- Eine wechselnde öffentliche Internetadresse wird jede Minute geprüft und bei Änderung kontrolliert neu verbunden, auch im Leerlauf.
+- Bei jedem Umbau muss geprüft werden, ob dieser Always-on-Alltag und der automatische Wiederaufbau weiterhin funktionieren.
 
 ## Bauen / Testen / Starten
 

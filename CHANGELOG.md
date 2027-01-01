@@ -5,6 +5,10 @@ Neueste Version zuerst. Die ausführlichen Release-Notes stehen unter [GitHub Re
 
 ---
 
+## 1.2.10 · Build 13 · January 2027
+- 🇬🇧 If the server does not answer, the tunnel stays on and the app shows “Waiting for server”. Tunnel switching and automatic reconnect were checked in the virtual Android. Not tested on a real phone.
+- 🇩🇪 Antwortet der Server nicht, bleibt der Tunnel an und die App zeigt „Warte auf Server“. Tunnelwechsel und automatisches Wiederverbinden wurden im virtuellen Android geprüft. Nicht auf einem echten Handy getestet.
+
 ## 1.2.9 · Build 12 · December 2026 🐛
 - 🇬🇧 Bugfix: tunnels are no longer overwritten when the storage is damaged; the unreadable-storage message stays visible, and the watchdog keeps running after a tunnel switch. Debug build verified; not tested on a device.
 - 🇩🇪 Bugfix: Tunnel werden bei beschädigtem Speicher nicht mehr überschrieben; die Meldung bei unlesbarem Speicher bleibt sichtbar, und die Überwachung läuft nach Tunnelwechsel weiter. Debug-Build geprüft; nicht auf einem Gerät getestet.
