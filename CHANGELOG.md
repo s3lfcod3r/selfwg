@@ -5,6 +5,10 @@ Neueste Version zuerst. Die ausführlichen Release-Notes stehen unter [GitHub Re
 
 ---
 
+## 1.2.11 · Build 14 · January 2027
+- English: The APK again includes the older v1 signature in addition to the v2 signature for older Android versions; structure and normal VPN functions are unchanged; tested in the virtual Android, not on a real phone.
+- Deutsch: Die APK erhält wieder die ältere v1-Signatur zusätzlich zur v2-Signatur für ältere Android-Versionen; Aufbau und normale VPN-Funktionen unverändert; im virtuellen Android getestet, nicht auf einem echten Handy.
+
 ## 1.2.10 · Build 13 · January 2027
 - 🇬🇧 If the server does not answer, the tunnel stays on and the app shows “Waiting for server”. Tunnel switching and automatic reconnect were checked in the virtual Android. Not tested on a real phone.
 - 🇩🇪 Antwortet der Server nicht, bleibt der Tunnel an und die App zeigt „Warte auf Server“. Tunnelwechsel und automatisches Wiederverbinden wurden im virtuellen Android geprüft. Nicht auf einem echten Handy getestet.

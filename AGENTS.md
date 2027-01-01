@@ -16,7 +16,7 @@ Zum Finden: `rg -n "BEGRIFF"`. Grosse Dateien nur zeilenweise (`sed -n`).
 **Versionsskala (nicht vermischen!):**
 | Ort | versionCode | versionName |
 |---|---|---|
-| `app/` (nur lokal, gebaut) | 13 | 1.2.10 |
+| `app/` (nur lokal, gebaut) | 14 | 1.2.11 |
 | `_android-src/` (veraltet) | 6 | 1.2.3 |
 
 ## Typ & Stack
